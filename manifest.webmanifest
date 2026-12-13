@@ -25,5 +25,29 @@
    "type": "image/png",
    "purpose": "maskable"
   }
- ]
+ ],
+ "id": "./",
+ "description": "Embedded prep, daily plan and job applications",
+ "shortcuts": [
+  {
+   "name": "Jobs",
+   "short_name": "Jobs",
+   "url": "./#jobs",
+   "icons": [
+    {
+     "src": "icon-192.png",
+     "sizes": "192x192"
+    }
+   ]
+  }
+ ],
+ "share_target": {
+  "action": "./",
+  "method": "GET",
+  "params": {
+   "title": "title",
+   "text": "text",
+   "url": "url"
+  }
+ }
 }
